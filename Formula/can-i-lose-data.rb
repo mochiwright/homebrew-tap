@@ -5,23 +5,23 @@ class CanILoseData < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.2.0/can-i-lose-data_v0.2.0_darwin_arm64.tar.gz"
-      sha256 "c963614af2a65d0d3534c8e7168bd250f10e9cb15fbc8181d3881fdcf5d0669e"
+      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_darwin_arm64.tar.gz"
+      sha256 "14dc2dbc2042ad90221d795edaef1b7117fb3afc03e2081b561ac13c6c6420a0"
     end
     on_intel do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.2.0/can-i-lose-data_v0.2.0_darwin_amd64.tar.gz"
-      sha256 "7d6f0dceecda61c2d9b93f8e9b711db00d1bd2be6006fff93964845073d0f681"
+      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_darwin_amd64.tar.gz"
+      sha256 "216a72f2b205a4e22839f9bea0b84431f00e704523d81696d89dae25506af63e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.2.0/can-i-lose-data_v0.2.0_linux_arm64.tar.gz"
-      sha256 "6cdb6008d816dac200fbe017783acd368c6589dc3caf1723d22c0b6fc1b25846"
+      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_linux_arm64.tar.gz"
+      sha256 "f672d3acdcdc66813c2cb03d677a4a98afbabc80be3d7d57d6b2d5cf4046a52c"
     end
     on_intel do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.2.0/can-i-lose-data_v0.2.0_linux_amd64.tar.gz"
-      sha256 "eebb5002cdb021eb36dddee37e713987ff1ec987d66332779e468536537f6858"
+      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_linux_amd64.tar.gz"
+      sha256 "09bcf076329e82c617446e527ecad7d109c7da4ef234ccf1ec04cbff89144e9d"
     end
   end
 
