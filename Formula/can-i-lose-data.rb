@@ -1,27 +1,27 @@
 class CanILoseData < Formula
   desc "Find Kubernetes credentials that can destroy data beyond recovery"
-  homepage "https://github.com/mokshitha-y/can-i-lose-data"
+  homepage "https://github.com/mochiwright/can-i-lose-data"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "14dc2dbc2042ad90221d795edaef1b7117fb3afc03e2081b561ac13c6c6420a0"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_darwin_arm64.tar.gz"
+      sha256 "5ab6314d967f9603c5a34e7b45f0f031128b2cc1a876337778f4a860a24f85c8"
     end
     on_intel do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_darwin_amd64.tar.gz"
-      sha256 "216a72f2b205a4e22839f9bea0b84431f00e704523d81696d89dae25506af63e"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_darwin_amd64.tar.gz"
+      sha256 "a5babba9dfbb3bb4dea010074561bed5112171da25b7ee907d06b87e1b1eef49"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_linux_arm64.tar.gz"
-      sha256 "f672d3acdcdc66813c2cb03d677a4a98afbabc80be3d7d57d6b2d5cf4046a52c"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_linux_arm64.tar.gz"
+      sha256 "f850d1aa824c8d30fe09287fa5e99fab6c816e3706e116751f6ffdb3ece0e35d"
     end
     on_intel do
-      url "https://github.com/mokshitha-y/can-i-lose-data/releases/download/v0.3.0/can-i-lose-data_v0.3.0_linux_amd64.tar.gz"
-      sha256 "09bcf076329e82c617446e527ecad7d109c7da4ef234ccf1ec04cbff89144e9d"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.4.0/can-i-lose-data_v0.4.0_linux_amd64.tar.gz"
+      sha256 "c44eec2c98fd162750b1fc4ad2360e2196d2b641b6c71306ad6fa0a672256160"
     end
   end
 
