@@ -5,23 +5,23 @@ class CanILoseData < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.0/can-i-lose-data_v0.5.0_darwin_arm64.tar.gz"
-      sha256 "3fdff3cd84d07706c0fa9579349f6fc25baa8886141c33798c564ecd72262e35"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_darwin_arm64.tar.gz"
+      sha256 "35055f0b90f53c31a59d8f1753fa57f4777d1542c3dfcf8f5ee7c9825fd85b71"
     end
     on_intel do
-      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.0/can-i-lose-data_v0.5.0_darwin_amd64.tar.gz"
-      sha256 "7d6bbc9094ca58d804fc7f508f2a8b7b2f2157f7303829c2af43d77f06f7900f"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_darwin_amd64.tar.gz"
+      sha256 "0658fb01eeaff4a201538650f86af2e569e9f039808eb903515e6493bee0e7a5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.0/can-i-lose-data_v0.5.0_linux_arm64.tar.gz"
-      sha256 "41e3d238f49afd76dc0306429d25a107c4cd7b5e9e12002bfbfd6b402ce231a1"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_linux_arm64.tar.gz"
+      sha256 "459c735b4874a44bcd70ff5ff4415bad7eb0d2a124e16c51c13ff5de93fdf906"
     end
     on_intel do
-      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.0/can-i-lose-data_v0.5.0_linux_amd64.tar.gz"
-      sha256 "6acecd355238e0a4e111607c59708028cf48acacaca3c1c91c15029b467f5d12"
+      url "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_linux_amd64.tar.gz"
+      sha256 "84985490f5d3eba2ade8e5658cc9ff2261c52e67dabddec72a4ee7f0a0c824f9"
     end
   end
 
